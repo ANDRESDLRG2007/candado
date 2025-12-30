@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descifrador de Candado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="lock-container">
+            <div class="lock-body">
+                <div class="lock-shackle"></div>
+                <div class="lock-face">
+                    <div class="combination-display">
+                        <div class="digit-container">
+                            <div class="digit" id="digit1">0</div>
+                        </div>
+                        <div class="digit-separator">-</div>
+                        <div class="digit-container">
+                            <div class="digit" id="digit2">0</div>
+                        </div>
+                        <div class="digit-separator">-</div>
+                        <div class="digit-container">
+                            <div class="digit" id="digit3">0</div>
+                        </div>
+                    </div>
+                    <div class="attempts-counter">
+                        <span class="counter-label">Intentos:</span>
+                        <span class="counter-value" id="attempts">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="instruction">
+                Presiona <span class="key-hint">ESPACIO</span> para probar la siguiente combinación
+            </div>
+            <button class="success-btn" id="successBtn">¡Lo Logré! 🎉</button>
+            <button class="reset-btn" id="resetBtn">Reiniciar</button>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🎉 ¡Felicitaciones! 🎉</h2>
+            </div>
+            <div class="modal-body">
+                <p class="modal-combination">Combinación encontrada:</p>
+                <p class="modal-combination-value" id="modalCombination">0-0-0</p>
+                <p class="modal-attempts">Total de intentos: <span id="modalAttempts">0</span></p>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-close-btn" id="closeModal">Cerrar</button>
+                <button class="modal-reset-btn" id="modalReset">Nuevo Intento</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
